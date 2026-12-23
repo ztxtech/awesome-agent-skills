@@ -4625,6 +4625,26 @@
       "license": "MIT",
       "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. English-language documents only.",
       "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "ztxtech/aion@ztxtech-aion-forecast-audit",
+      "name": "ztxtech-aion-forecast-audit",
+      "description": "Audit two forecast backtests on matched origins when a history-window change can alter which origins are scored; reports coverage, paired MAE and per-horizon differences.",
+      "category": "data",
+      "source": {
+        "repository": "ztxtech/aion",
+        "repository_url": "https://github.com/ztxtech/aion",
+        "skill_path": "skills/ztxtech-aion-forecast-audit",
+        "skill_url": "https://github.com/ztxtech/aion/blob/Orca/skills/ztxtech-aion-forecast-audit/SKILL.md",
+        "ref": "Orca",
+        "verified_blob_sha": "9f87aef64f7163daeec86585ef8948d34f57780d",
+        "verified_on": "2026-12-23",
+        "verified_commit_sha": "8904efaf1c25d5428d6180fc7cd89ca8ea3eb812"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Standalone checklist: plain Markdown, no additional software, accounts or network access required. Optional AION framework (Node.js 20+, Magpie and Orca for the full workflow) is not required for the checklist.",
+      "notes": "First-party submission by ztxtech, author of the repository and skill. MIT licensed. Optionally, the full AION harness installs with `npx @ztxtech/aion init`."
     }
   ],
   "sources": [
@@ -4807,6 +4827,11 @@
       "repository": "alapha888/agent-skills-en",
       "repository_license": "MIT",
       "license_url": "https://github.com/alapha888/agent-skills-en/blob/master/LICENSE"
+    },
+    {
+      "repository": "ztxtech/aion",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/ztxtech/aion/blob/Orca/LICENSE"
     }
   ]
 }
